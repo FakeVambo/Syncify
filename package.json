@@ -1,0 +1,37 @@
+{
+  "name": "syncify",
+  "version": "1.0.0",
+  "description": "CLI tool to migrate Spotify playlists to YouTube",
+  "type": "module",
+  "main": "./src/migrator.js",
+  "bin": {
+    "syncify": "./bin/syncify.js"
+  },
+  "files": [
+    "bin/",
+    "src/",
+    "README.md",
+    "LICENSE"
+  ],
+  "scripts": {
+    "start": "node bin/syncify.js",
+    "test": "node --test",
+    "check": "node --check bin/syncify.js && node --check src/config.js && node --check src/errors.js && node --check src/migrator.js && node --check src/oauthServer.js && node --check src/retry.js && node --check src/spotify.js && node --check src/tokenStore.js && node --check src/youtube.js"
+  },
+  "keywords": [
+    "spotify",
+    "youtube",
+    "playlist",
+    "migration",
+    "cli"
+  ],
+  "license": "MIT",
+  "dependencies": {
+    "dotenv": "^17.2.3",
+    "googleapis": "^161.0.0",
+    "open": "^10.2.0"
+  },
+  "engines": {
+    "node": ">=18.0.0"
+  }
+}
